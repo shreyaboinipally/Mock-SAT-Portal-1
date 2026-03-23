@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mock SAT Portal</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="page-shell"></div>
+  <div class="ambient-orb orb-one"></div>
+  <div class="ambient-orb orb-two"></div>
+  <header class="site-header">
+    <div class="brand-mark">MS</div>
+    <div>
+      <p class="eyebrow">Exam Simulation</p>
+      <h1>Mock SAT Assessment</h1>
+    </div>
+  </header>
+  <main>
+    <!-- Start screen -->
+    <section id="start-screen" class="screen active">
+      <div class="launch-rail">
+        <span>Timed simulation</span>
+        <span>Resume support</span>
+        <span>Question palette</span>
+        <span>Review flow</span>
+        <span>Instant scoring</span>
+        <span>Practice mode</span>
+      </div>
+      <div class="hero-card">
+        <div class="hero-copy">
+          <p class="eyebrow">Focused Practice</p>
+          <h2>Train like test day without the clutter.</h2>
+          <p class="hero-text">
+            This mock SAT assessment includes timed <strong>Reading and Writing</strong>
+            and <strong>Math</strong> sections. Move through one question at a time,
+            stay aware of the clock, and review a section-by-section score summary at the end.
+          </p>
+          <div class="setup-panel">
+            <label class="setup-option">
+              <input id="timed-mode-toggle" type="checkbox" checked />
+              <span>Timed mode</span>
+            </label>
+            <label class="setup-option">
+              <input id="shuffle-toggle" type="checkbox" />
+              <span>Shuffle questions</span>
+            </label>
+          </div>
+          <p id="setup-preview" class="setup-preview">Current setup: Timed + Standard order</p>
+          <div class="hero-actions">
+            <button id="start-btn">Start Assessment</button>
+            <button id="resume-btn" class="secondary-btn" hidden>Resume Session</button>
+          </div>
+          <div class="hero-proof">
+            <div class="proof-card">
+              <span class="meta-label">Experience</span>
+              <strong>Adaptive-feeling practice flow</strong>
+            </div>
+            <div class="proof-card">
+              <span class="meta-label">Built For</span>
+              <strong>Fast drills and full mock sessions</strong>
+            </div>
+          </div>
+        </div>
+        <aside class="hero-panel">
+          <div class="hero-spotlight">
+            <p class="eyebrow">Portal Snapshot</p>
+            <div class="spotlight-grid">
+              <div class="spotlight-metric">
+                <strong id="hero-accuracy-target">85%</strong>
+                <span>Target mastery</span>
+              </div>
+              <div class="spotlight-metric">
+                <strong id="hero-mode-label">Timed</strong>
+                <span>Current mode</span>
+              </div>
+            </div>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Questions</span>
+            <strong id="hero-question-count">20 practice questions</strong>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Sections</span>
+            <strong id="hero-section-count">2 timed blocks</strong>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Estimated Time</span>
+            <strong id="hero-duration">About 20 minutes</strong>
+          </div>
+        </aside>
+      </div>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <span class="meta-label">Flow</span>
+          <strong>Walk in and start fast</strong>
+          <p>No setup friction. The portal is built for quick sessions and clean pacing.</p>
+        </div>
+        <div class="feature-card">
+          <span class="meta-label">Review</span>
+          <strong>Immediate correction view</strong>
+          <p>Students can see missed questions, flagged items, and section-by-section outcomes right away.</p>
+        </div>
+        <div class="feature-card">
+          <span class="meta-label">Presentation</span>
+          <strong>Showcase-ready interface</strong>
+          <p>Designed to feel like a real prep product instead of a plain classroom demo.</p>
+        </div>
+      </div>
+    </section>
+    <!-- Test-taking screen -->
+    <section id="test-screen" class="screen">
+      <div class="assessment-layout">
+        <div id="status-banner" class="status-banner" hidden></div>
+        <div id="section-header">
+          <div>
+            <p class="eyebrow">Live Section</p>
+            <h2 id="section-title"></h2>
+          </div>
+          <button id="timer" type="button" aria-live="polite">00:00</button>
+        </div>
+        <div class="progress-strip">
+          <div>
+            <span class="meta-label">Section Progress</span>
+            <strong id="progress-text">Question 1 of 1</strong>
+          </div>
+          <div>
+            <span class="meta-label">Selected Answer</span>
+            <strong id="selection-status">Not selected</strong>
+          </div>
+          <div>
+            <span class="meta-label">Answered in Section</span>
+            <strong id="answered-count">0 answered</strong>
+          </div>
+          <div>
+            <span class="meta-label">Marked for Review</span>
+            <strong id="marked-count">0 flagged</strong>
+          </div>
+        </div>
+        <div class="overall-progress-card">
+          <div class="overall-progress-copy">
+            <span class="meta-label">Overall Completion</span>
+            <strong id="overall-progress-text">0% complete</strong>
+          </div>
+          <div class="overall-progress-track">
+            <div id="overall-progress-bar" class="overall-progress-bar"></div>
+          </div>
+        </div>
+        <div class="assessment-body">
+          <div id="question-container"></div>
+          <aside class="question-sidebar">
+            <div class="sidebar-card">
+              <span class="meta-label">Section Tracker</span>
+              <div id="section-pills" class="section-pills"></div>
+            </div>
+            <div class="sidebar-card shortcut-card">
+              <span class="meta-label">Shortcuts</span>
+              <div class="shortcut-list">
+                <div><kbd>1-4</kbd><span>Select answer</span></div>
+                <div><kbd>←</kbd><span>Previous</span></div>
+                <div><kbd>→</kbd><span>Next</span></div>
+                <div><kbd>M</kbd><span>Mark for review</span></div>
+              </div>
+            </div>
+            <div class="sidebar-card">
+              <span class="meta-label">Question Palette</span>
+              <div class="palette-legend">
+                <span><i class="legend-dot current-dot"></i>Current</span>
+                <span><i class="legend-dot answered-dot"></i>Answered</span>
+                <span><i class="legend-dot flagged-dot"></i>Flagged</span>
+              </div>
+              <div id="question-palette" class="question-palette"></div>
+            </div>
+          </aside>
+        </div>
+        <div id="navigation">
+          <button id="home-btn" class="secondary-btn">Back to Home</button>
+          <button id="flag-btn" class="secondary-btn">Mark for Review</button>
+          <button id="unanswered-btn" class="secondary-btn">First Unanswered</button>
+          <button id="prev-btn" class="secondary-btn">Previous</button>
+          <button id="next-btn">Next</button>
+        </div>
+      </div>
+    </section>
+    <!-- Results screen -->
+    <section id="results-screen" class="screen">
+      <div class="results-card">
+        <div class="results-head">
+          <div>
+            <p class="eyebrow">Results</p>
+            <h2>Your Performance</h2>
+          </div>
+          <div class="results-actions">
+            <button id="results-home-btn" class="secondary-btn">Back to Home</button>
+            <button id="restart-btn">Retake Assessment</button>
+          </div>
+        </div>
+        <div class="results-showcase">
+          <div id="results-summary" class="results-summary"></div>
+          <div class="score-orbit-card">
+            <div class="score-orbit">
+              <div class="score-orbit-ring">
+                <div id="score-orbit-fill" class="score-orbit-fill"></div>
+              </div>
+              <div class="score-orbit-core">
+                <strong id="score-orbit-value">0%</strong>
+                <span id="score-orbit-label">Overall</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="results-insights" class="results-insights"></div>
+        <div id="next-step-panel" class="next-step-panel"></div>
+        <div id="results-container"></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>Designed for demonstration purposes only.</p>
+  </footer>
+  <script src="/script.js"></script>
+</body>
+</html>

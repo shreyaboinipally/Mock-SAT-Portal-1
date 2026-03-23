@@ -1,0 +1,242 @@
+[
+  {
+    "id": "rw1",
+    "section": "Reading and Writing",
+    "question": "Which sentence best states the main claim of an argumentative essay?",
+    "options": [
+      "A sentence that gives the essay's central position",
+      "A sentence that repeats a quotation from the source",
+      "A sentence that lists every supporting detail",
+      "A sentence that asks the reader a question"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "rw2",
+    "section": "Reading and Writing",
+    "question": "Choose the sentence with correct punctuation.",
+    "options": [
+      "Maria studied for hours, therefore she felt prepared.",
+      "Maria studied for hours; therefore, she felt prepared.",
+      "Maria studied; for hours therefore, she felt prepared.",
+      "Maria studied for hours therefore; she felt prepared."
+    ],
+    "correct": 1
+  },
+  {
+    "id": "rw3",
+    "section": "Reading and Writing",
+    "question": "The scientist's proposal was so ____ that it changed how the team approached the problem.",
+    "options": [
+      "ordinary",
+      "innovative",
+      "careless",
+      "silent"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "rw4",
+    "section": "Reading and Writing",
+    "question": "Which transition best completes the sentence? The first experiment failed. ____, the researchers adjusted their method and tried again.",
+    "options": [
+      "Similarly",
+      "However",
+      "As a result",
+      "For example"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "rw5",
+    "section": "Reading and Writing",
+    "question": "Which sentence is the clearest and most concise?",
+    "options": [
+      "The reason why the committee delayed the vote was because members wanted more time.",
+      "The committee delayed the vote because members wanted more time.",
+      "Members of the committee were the ones who wanted more time, so the vote was delayed by them.",
+      "Because more time was wanted, there was a delay in the vote by the committee."
+    ],
+    "correct": 1
+  },
+  {
+    "id": "rw6",
+    "section": "Reading and Writing",
+    "question": "A student wants to emphasize that a new city park increased neighborhood activity. Which evidence would be most relevant?",
+    "options": [
+      "The park's designer studied landscape architecture in college.",
+      "Local residents reported visiting nearby shops more often after the park opened.",
+      "The park's benches were painted green last spring.",
+      "The city also repaired traffic lights across town."
+    ],
+    "correct": 1
+  },
+  {
+    "id": "rw7",
+    "section": "Reading and Writing",
+    "question": "Which choice best combines the sentences? The novel was published in 1965. It quickly became a bestseller.",
+    "options": [
+      "Published in 1965, the novel quickly became a bestseller.",
+      "The novel was published in 1965, and quickly, it became a bestseller, too.",
+      "The novel, which was published in 1965 and it quickly became a bestseller.",
+      "In 1965 the novel published quickly became a bestseller."
+    ],
+    "correct": 0
+  },
+  {
+    "id": "rw8",
+    "section": "Reading and Writing",
+    "question": "Which sentence maintains a formal academic tone?",
+    "options": [
+      "The data totally proves the point in a big way.",
+      "The data strongly supports the researchers' conclusion.",
+      "The data is kind of helpful for the argument.",
+      "The data really, really shows what happened."
+    ],
+    "correct": 1
+  },
+  {
+    "id": "rw9",
+    "section": "Reading and Writing",
+    "question": "Which interpretation is best supported by a passage describing a character who repeatedly avoids difficult conversations?",
+    "options": [
+      "The character values direct conflict above all else.",
+      "The character is comfortable expressing every opinion openly.",
+      "The character may be afraid of confrontation.",
+      "The character has no interest in relationships."
+    ],
+    "correct": 2
+  },
+  {
+    "id": "rw10",
+    "section": "Reading and Writing",
+    "question": "Which revision correctly fixes the subject-verb agreement error? The list of required supplies are posted online.",
+    "options": [
+      "The list of required supplies is posted online.",
+      "The list of required supplies are posting online.",
+      "The list of required supplies have been posted online.",
+      "The list of required supplies were posted online."
+    ],
+    "correct": 0
+  },
+  {
+    "id": "m1",
+    "section": "Math",
+    "question": "Solve for x: 2x + 3 = 11.",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "m2",
+    "section": "Math",
+    "question": "What is the area of a circle with radius 5? Use pi approximately equal to 3.14.",
+    "options": [
+      "25.0",
+      "31.4",
+      "78.5",
+      "157.0"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "m3",
+    "section": "Math",
+    "question": "If f(x) = 3x^2 and g(x) = x + 4, what is f(g(2))?",
+    "options": [
+      "48",
+      "72",
+      "36",
+      "16"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "m4",
+    "section": "Math",
+    "question": "A store discounts a $60 backpack by 25%. What is the sale price?",
+    "options": [
+      "$15",
+      "$35",
+      "$45",
+      "$48"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "m5",
+    "section": "Math",
+    "question": "If 3y - 7 = 11, what is the value of y?",
+    "options": [
+      "6",
+      "5",
+      "4",
+      "3"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "m6",
+    "section": "Math",
+    "question": "Which expression is equivalent to (x + 2)(x - 2)?",
+    "options": [
+      "x^2 - 4",
+      "x^2 + 4",
+      "2x^2 - 4",
+      "x^2 - 2x + 4"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "m7",
+    "section": "Math",
+    "question": "A line has slope 3 and passes through the point (2, 5). What is its equation in slope-intercept form?",
+    "options": [
+      "y = 3x - 1",
+      "y = 3x + 1",
+      "y = 5x - 3",
+      "y = 2x + 5"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "m8",
+    "section": "Math",
+    "question": "What is the mean of 4, 7, 8, and 13?",
+    "options": [
+      "7",
+      "8",
+      "8.5",
+      "9"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "m9",
+    "section": "Math",
+    "question": "If a rectangle has length 12 and width 7, what is its perimeter?",
+    "options": [
+      "19",
+      "38",
+      "48",
+      "84"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "m10",
+    "section": "Math",
+    "question": "The solution to 5(x - 1) = 3x + 9 is:",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correct": 2
+  }
+]
